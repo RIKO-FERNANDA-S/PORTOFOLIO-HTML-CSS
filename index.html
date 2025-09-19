@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Riko Fernanda S.</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- LINK KONEKSI CSS -->
+    <link href="style.css" rel="stylesheet" />
+
+    <!-- LINK GOOGLE FONT  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ICON NYA CUY -->
+    <link rel="icon" href="/img/download.png" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="box-navbar1">
+        <a href="#">RIKO FERNANDA S.</a>
+      </div>
+      <div class="box-navbar2">
+        <div class="in-box">
+          <a href="#tentang">Tentang</a>
+          <a href="#pengalaman">Pengalaman</a>
+          <a href="#sertifikat">Sertifikat</a>
+        </div>
+      </div>
+      <div class="box-navbar3">
+        <button>Download cv</button>
+      </div>
+    </nav>
+
+    <section class="home">
+      <div class="text-home1">
+        <h1>Hello</h1>
+        <p>
+          "Ingat ya, badai pasti berlalu. Sebentar lagi langit akan cerah lagi."
+        </p>
+        <a href="#pengalaman">Lihat Pengalaman Ku Yuk</a>
+      </div>
+      <div class="effect-lamp"></div>
+      <div class="box-image">
+        <img src="img/myfoto.png" alt="myfoto" />
+      </div>
+      <div class="text-home2">
+        <h1>I am</h1>
+        <h1>Riko</h1>
+        <h1>Fernanda</h1>
+        <h1>Saputra</h1>
+      </div>
+      <div class="pembatas">
+        <div class="marquee-content">
+          <span>RIKO FERNANDA SAPUTRA</span>
+          <span>-</span>
+          <span>RIKO FERNANDA SAPUTRA</span>
+          <span>-</span>
+          <span>RIKO FERNANDA SAPUTRA</span>
+          <span>-</span>
+          <span>RIKO FERNANDA SAPUTRA</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="about">
+      <article class="box-tentang">
+        <div class="img-tentang">
+          <img src="/img//a.jpg" alt="" />
+          <div class="icon-tentang">
+            <i class="fa-brands fa-github-alt"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-whatsapp"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+        </div>
+        <div class="text-tentang">
+          <h3>Mahasiswa Informatika UPN Jatim sekaligus Web Developer</h3>
+          <p>
+            Halo! Saya seorang mahasiswa Informatika di UPN Jawa Timur yang juga
+            berfokus sebagai Web Developer. Saya suka menantang diri sendiri
+            lewat berbagai project maupun kompetisi. Buat saya, kompetitif itu
+            bukan hanya soal menang, tapi bagaimana bisa terus berkembang lebih
+            baik setiap harinya. Dengan semangat inovatif dan kreatif, saya
+            ingin menghadirkan solusi digital yang bukan hanya fungsional, tapi
+            juga punya pengalaman pengguna yang menyenangkan. Coding bukan
+            sekadar hobi, tapi juga cara saya untuk berkarya dan berkontribusi.
+          </p>
+        </div>
+      </article>
+    </section>
+    <section id="pengalaman" class="pengalaman"></section>
+    <section id="sertifikat" class="sertifikat"></section>
+
+    <footer class="footer"></footer>
+
+    <script>
+      const navbar = document.querySelector(".navbar");
+      const inBox = document.querySelector(".in-box");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 50) {
+          navbar.classList.add("scrolled");
+        } else {
+          navbar.classList.remove("scrolled");
+        }
+      });
+    </script>
+  </body>
+</html>
